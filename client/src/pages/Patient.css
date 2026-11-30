@@ -1,0 +1,145 @@
+.patients-page {
+    min-height: 100vh;
+    background: #f1f5f9;
+    padding-bottom: 30px;
+    font-family: Arial, sans-serif;
+}
+
+.patient-header {
+    background: #2563eb;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.patient-header button {
+    background: white;
+    color: #2563eb;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.patient-form-container {
+    background: white;
+    margin: 30px 40px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.patient-form-container h2,
+.patient-table-container h2 {
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-grid input,
+.form-grid select,
+.patient-form-container textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.patient-form-container textarea:focus {
+    border-color: #2563eb;
+}
+
+.patient-form-container textarea {
+    margin-top: 20px;
+    height: 90px;
+    resize: vertical;
+}
+
+.save-btn {
+    margin-top: 20px;
+    padding: 13px 30px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.save-btn:hover {
+    background: #1d4ed8;
+}
+
+.patient-table-container {
+    background: white;
+    margin: 30px 40px;
+    padding: 30px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.patient-table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+}
+
+.patient-table-container th,
+.patient-table-container td {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+.patient-table-container th {
+    background: #eff6ff;
+    color: #1e40af;
+}
+
+.edit-btn {
+    background: #059669;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media(max-width: 600px) {
+
+    .patient-header {
+        padding: 15px;
+    }
+
+    .patient-form-container,
+    .patient-table-container {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
