@@ -87,3 +87,25 @@
         padding: 25px;
     }
 }
+
+.register-container {
+    width: 100%;
+    min-height: 100vh;
+
+    background-image: url("/register.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-box {
+    width: 350px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}

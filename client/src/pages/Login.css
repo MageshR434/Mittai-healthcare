@@ -1,79 +1,118 @@
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 .login-container {
     width: 100%;
     min-height: 100vh;
+
+    background-image: url("login.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #667eea, #764ba2);
-    font-family: Arial, sans-serif;
+
+    padding: 20px;
 }
+
+/* Login Box */
 
 .login-box {
     width: 380px;
-    padding: 40px;
-    background-color: white;
-    border-radius: 15px;
+    padding: 40px 35px;
+
+    background: rgba(255, 255, 255, 0.90);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 18px;
+
+    box-shadow: 0 10px 35px rgba(0, 50, 100, 0.25);
+
     text-align: center;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
 }
 
 .login-box h2 {
+    color: #064477;
     font-size: 30px;
-    color: #333;
     margin-bottom: 30px;
+    font-weight: 700;
 }
+
+/* Input Fields */
 
 .login-box input {
     width: 100%;
-    padding: 13px;
+    padding: 14px 16px;
     margin-bottom: 20px;
-    border: 1px solid #ccc;
-    border-radius: 7px;
+
+    border: 1px solid #c5dced;
+    border-radius: 9px;
+
     font-size: 15px;
     outline: none;
+
+    background: #ffffff;
+    transition: 0.3s;
 }
 
 .login-box input:focus {
-    border-color: #667eea;
+    border-color: #0878d1;
+    box-shadow: 0 0 8px rgba(0, 120, 220, 0.2);
 }
+
+/* Login Button */
 
 .login-box button {
     width: 100%;
-    padding: 13px;
-    background-color: #667eea;
+    padding: 14px;
+
+    background: linear-gradient(135deg, #0878e8, #0055ad);
+
     color: white;
     border: none;
-    border-radius: 7px;
+    border-radius: 9px;
+
     font-size: 17px;
+    font-weight: 600;
+
     cursor: pointer;
     transition: 0.3s;
 }
 
 .login-box button:hover {
-    background-color: #4c5fd5;
+    background: linear-gradient(135deg, #0055ad, #003d80);
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px rgba(0, 70, 150, 0.3);
 }
+
+/* Create Account Link */
 
 .login-box a {
     display: inline-block;
     margin-top: 22px;
-    color: #667eea;
+
+    color: #0878d1;
+    font-size: 15px;
+    font-weight: 600;
+
     text-decoration: none;
-    font-size: 14px;
 }
 
 .login-box a:hover {
+    color: #003d80;
     text-decoration: underline;
 }
 
-@media (max-width: 450px) {
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
     .login-box {
-        width: 90%;
-        padding: 25px;
+        width: 100%;
+        padding: 30px 22px;
     }
 }
